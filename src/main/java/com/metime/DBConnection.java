@@ -5,7 +5,7 @@ import java.sql.SQLException;
 public class DBConnection {
     private static final String URL      = "jdbc:mysql://thomas.proxy.rlwy.net:13562/railway";
     private static final String USER     = "root";
-    private static final String PASSWORD = "uhaHWhYwIvdLrcXprzfbGUGcLnUfBJmf";
+    private static final String PASSWORD = "Pragati$14";
     public static Connection getConnection() {
         Connection con = null;
         try {
